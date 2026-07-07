@@ -1,3 +1,10 @@
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Anthropic API](https://img.shields.io/badge/Anthropic-Claude%20Haiku%204.5-D97757?logo=anthropic&logoColor=white)
+![Sem frameworks](https://img.shields.io/badge/frameworks-nenhum%20(API%20crua)-2ea44f)
+![Status](https://img.shields.io/badge/status-projeto%20did%C3%A1tico-blue)
+![Plataforma](https://img.shields.io/badge/plataforma-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)
+![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-yellow)
+
 # Agente IA Básico — um agente de LLM construído do zero
 
 Mini agente de linha de comando em **Python puro + SDK da Anthropic**, sem frameworks de agentes (LangChain, CrewAI, etc.). O agente recebe uma tarefa sobre uma pasta local de código e **decide sozinho** como resolvê-la: quais ferramentas chamar, em que ordem, quando parar.
